@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WarehousePro - Warehouse Management System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="auth">
+  <form class="card authbox" onsubmit="login(event)">
+    <h1>🏭 Warehouse<span>Pro</span></h1>
+    <p>Sign in to manage your warehouse.</p>
+    <input id="aEmail" type="email" placeholder="Email" required>
+    <input id="aPass" type="password" placeholder="Password (min 4 characters)" minlength="4" required>
+    <button type="submit">Log in</button>
+    <button type="button" class="alt" onclick="register()">Create account</button>
+    <small id="aMsg"></small>
+  </form>
+</div>
+<div id="app" hidden>
+  <aside id="side"><div class="logo">🏭 Warehouse<span>Pro</span></div><nav id="nav"></nav></aside>
+  <div class="main">
+    <header class="top">
+      <button class="burger" onclick="document.body.classList.toggle('open')" aria-label="Menu">☰</button>
+      <strong id="title"></strong>
+      <span class="grow"></span><span id="who"></span>
+      <button class="alt sm" onclick="logout()">Log out</button>
+    </header>
+    <main id="view"></main>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
