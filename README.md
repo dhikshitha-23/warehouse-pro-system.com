@@ -3,7 +3,7 @@
 Frontend-only web app built for the Free Web Development Internship (Task WD-LOG-003).
 
 ## Features
-- Dashboard: inventory overview, stock alerts, open shipments, warehouse capacity
+- Dashboard: inventory overview, stock alerts, open shipments, warehouse apacity
 - Product management (add, edit, delete, search) with SKU, name, category, price, quantity
 - Stock management: adjustments, low-stock alerts, 4 statuses (In Stock, Low Stock, Out of Stock, On Order)
 - Incoming shipments: purchase orders, receiving, put-away
